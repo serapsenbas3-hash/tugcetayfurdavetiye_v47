@@ -1,0 +1,37 @@
+
+/* Reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-family: 'Times New Roman', Times, serif;color:#111;background:#fff;}
+
+/* Layout */
+.page{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:24px;text-align:center}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(0.95);z-index:0}
+.content{position:relative;z-index:2;max-width:900px;width:100%;padding:20px}
+
+/* Page1 */
+.names{font-size:48px;font-weight:700;font-style:italic;color:#000;text-shadow:none}
+.lead{margin-top:16px;font-size:18px;font-style:italic;color:#000}
+.parents{margin-top:18px;font-size:16px;font-style:italic;color:#000;white-space:pre}
+.scroll-hint{position:absolute;left:0;right:0;bottom:18px;font-family:Calibri,Arial,sans-serif;font-size:14px;color:#000;z-index:3}
+
+/* Page2 */
+.info .info-box{background:rgba(255,255,255,0.9);padding:26px;border-radius:12px;display:inline-block;box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+.info h2{font-size:32px;margin-bottom:12px}
+.btn.map{background:#198754;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:12px}
+
+/* Page3 - RSVP */
+.rsvp .form-card{background:rgba(255,255,255,0.95);padding:18px;border-radius:10px;max-width:380px;margin:0 auto;box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+.rsvp h3{margin-bottom:8px;font-family:'Times New Roman',Times,serif}
+.fields{display:flex;flex-direction:column;gap:10px;align-items:center}
+.fields input{width:220px;max-width:86%;padding:8px;border:1px solid #ccc;border-radius:6px;font-size:15px}
+.btn.submit{background:#198754;color:#fff;border:none;padding:10px 16px;border-radius:8px;cursor:pointer}
+
+/* Thank message container */
+.thank{padding:12px;text-align:center}
+
+/* Responsive */
+@media (max-width:480px){
+  .names{font-size:34px}
+  .fields input{width:88%}
+  .info h2{font-size:24px}
+}

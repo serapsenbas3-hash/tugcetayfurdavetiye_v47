@@ -1,0 +1,59 @@
+
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tuğçe & Tayfur - Davetiye</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="site">
+  <section id="page1" class="page">
+    <div class="bg" style="background-image:url('images/page1_bg.jpg')"></div>
+    <div class="content">
+      <h1 class="names">Tuğçe &amp; Tayfur</h1>
+      <p class="lead">Bir ömür boyu sürecek beraberliğimize ilk adımı atarken<br>siz değerli dostlarımızı aramızda görmekten mutluluk duyarız.</p>
+      <p class="parents">Elif – Vural ŞENBAŞ                                        Suna – Turhan TATAR</p>
+    </div>
+    <div class="scroll-hint">Detaylar için aşağı kaydırınız.</div>
+  </section>
+
+  <section id="page2" class="page">
+    <div class="bg" style="background-image:url('images/page2_bg.jpg')"></div>
+    <div class="content info">
+      <h2>Düğün Bilgileri</h2>
+      <div class="info-box">
+        <p><strong>Adres:</strong> Ezo Davet Salonu<br/>Denizköşkler, Dr. Sadık Ahmet Cd. No:35, 34315 Avcılar/İstanbul</p>
+        <p><strong>Tarih:</strong> 4 Ekim 2025 Cumartesi</p>
+        <p><strong>Saat:</strong> 19:00 - <strong>Nikah:</strong> 19:15</p>
+        <a class="btn map" href="https://www.google.com/maps/search/?api=1&query=Ezo+Davet+Salonu+Avcilar" target="_blank" rel="noopener">Yol Tarifi</a>
+        <div id="countdown" class="countdown" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="page3" class="page">
+    <div class="bg" style="background-image:url('images/page3_bg.jpg')"></div>
+    <div class="content rsvp">
+      <div class="form-card">
+        <h3>Katılım Bildirimi</h3>
+        <form id="katilimForm" action="https://formsubmit.co/tt16052025@gmail.com" method="POST" autocomplete="on">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_subject" value="Düğün Katılım Bildirimi">
+          <label class="sr-only">Ad Soyad<input name="Ad Soyad" type="text" placeholder="Adınız Soyadınız" required></label>
+          <label class="sr-only">Katılımcı Sayısı<input name="Katılımcı Sayısı" type="number" placeholder="Katılımcı Sayısı" min="1" required></label>
+          <div class="fields">
+            <input name="Ad Soyad" type="text" placeholder="Adınız Soyadınız" required>
+            <input name="Katılımcı Sayısı" type="number" placeholder="Katılımcı Sayısı" min="1" required>
+          </div>
+          <button type="submit" class="btn submit">Gönder</button>
+        </form>
+        <div id="tesekkurMesaji" class="thank" aria-live="polite" style="display:none;"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
